@@ -8,7 +8,7 @@ const projects = [
     description: "Centralized logistics hub for UP CURSOR's Activities Committee.",
     image: activitiesHub,
     demoUrl: 'https://logistics-gray-six.vercel.app/',
-    sourceUrl: 'https://github.com/rdrgzj/logistics',
+    sourceUrl: 'https://github.com/rdrgzj/activities-hub',
     tags: ['React', 'Typescript', 'Tailwind CSS', 'Vite', 'Vercel'],
   },
 ];

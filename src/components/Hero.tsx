@@ -17,7 +17,7 @@ export function Hero() {
         <h1 className="text-5xl sm:text-6xl lg:text-7xl mb-6 font-mono">Jana Rodriguez</h1>
         <div className="mb-8 text-gray-500 font-mono">{'}'}</div>
         <p className="text-xl sm:text-2xl text-gray-400 mb-12 max-w-2xl mx-auto">
-          AI Automation, Full-Stack WebDev
+          Full-Stack Web Development
         </p>
         <div className="inline-flex font-mono gap-4">
           <button 
