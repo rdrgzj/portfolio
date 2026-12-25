@@ -1,6 +1,6 @@
-// <LayoutTemplate /> 
+// <CircleLetterE /> <LayoutTemplate /> <Wrench />
 
-import { CircleLetterE, Code2, Layers } from 'lucide-react';
+import { Code2, Layers, Wrench, LayoutTemplate } from 'lucide-react';
 
 const skills = [
   {
@@ -14,17 +14,17 @@ const skills = [
     items: ['Python', 'Node.js'],
   },
   {
-    icon: CircleLetterE,
+    icon: LayoutTemplate,
     title: 'Prototyping',
     items: ['Canva', 'Figma'],
   },
+  // {
+  //   icon: CircleLetterE,
+  //   title: 'placeholder',
+  //   items: ['Power Automate'],
+  // },
   {
-    icon: CircleLetterE,
-    title: 'Automation',
-    items: ['Power Automate'],
-  },
-  {
-    icon: CircleLetterE,
+    icon: Wrench,
     title: 'Tools',
     items: ['Git'],
   },
