@@ -1,3 +1,5 @@
+// <LayoutTemplate /> 
+
 import { CircleLetterE, Code2, Layers } from 'lucide-react';
 
 const skills = [

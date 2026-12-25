@@ -11,7 +11,7 @@ export function About() {
           
           <div className="mb-8">
             <h4 className="text-2xl font-bold leading-tight">
-              Lazy enough to dislike repetitive tasks.
+              Lazy enough to dislike tedious tasks.
             </h4>
             <h3 className="text-4xl font-bold leading-tight mt-2">
               Curious enough to build solutions for them.
