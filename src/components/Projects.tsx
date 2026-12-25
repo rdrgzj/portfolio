@@ -5,11 +5,11 @@ const projects = [
   {
     id: 1,
     title: 'Activities Hub',
-    description: 'Centralized logistics hub for UP CURSOR`s Activities Committee.',
+    description: "Centralized logistics hub for UP CURSOR's Activities Committee.",
     image: activitiesHub,
     demoUrl: 'https://logistics-gray-six.vercel.app/',
     sourceUrl: 'https://github.com/rdrgzj/logistics',
-    tags: ['React', 'Typescript', 'Vercel'],
+    tags: ['React', 'Typescript', 'Tailwind CSS', 'Vite', 'Vercel'],
   },
 ];
 

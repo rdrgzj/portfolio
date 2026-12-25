@@ -1,4 +1,4 @@
-import { CircleLetterE, Code2, Layers, Server, Database, GitBranch, Wrench } from 'lucide-react';
+import { CircleLetterE, Code2, Layers } from 'lucide-react';
 
 const skills = [
   {
