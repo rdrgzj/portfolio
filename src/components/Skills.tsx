@@ -32,7 +32,7 @@ export function Skills() {
   return (
     <section id="skills" className="min-h-screen bg-white text-black px-4 py-20">
       <div className="max-w-7xl mx-auto">
-        <h2 className="text-4xl sm:text-5xl mb-8 text-center font-mono">{'<Skills />'}</h2>
+        <h2 className="text-4xl sm:text-5xl mb-8 text-center font-mono font-bold">{'<Skills />'}</h2>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {skills.map((skill) => {
             const Icon = skill.icon;

@@ -17,14 +17,15 @@ export function Projects() {
   return (
     <section id="projects" className="min-h-screen bg-black text-white px-4 py-20">
       <div className="max-w-7xl mx-auto">
-        <h2 className="text-4xl sm:text-5xl mb-14 text-center font-mono">
+        <h2 className="text-4xl sm:text-5xl mb-14 text-center font-mono font-bold">
           {'<Projects />'}
         </h2>
-        <div className="grid md:grid-cols-2 gap-8">
+
+        <div className="flex flex-wrap justify-center gap-8">
           {projects.map((project) => (
             <div 
               key={project.id} 
-              className="group bg-white/5 hover:bg-white/10 transition-all duration-300 overflow-hidden border border-white/10"
+              className="group w-full md:w-[calc(50%_-_1rem)] bg-white/5 hover:bg-white/10 transition-all duration-300 overflow-hidden border border-white/10"
             >
               <div className="grid aspect-video place-items-center overflow-hidden bg-gray-900">
                 <img
