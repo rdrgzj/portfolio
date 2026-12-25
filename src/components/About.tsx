@@ -5,7 +5,7 @@ export function About() {
     <section id="about" className="flex items-center px-8 py-24">
       <div className="mx-auto grid max-w-7xl items-center gap-6 lg:grid-cols-2 lg:gap-12">
         <div className="items-center">
-          <h2 className="text-4xl sm:text-5xl mb-8 font-mono">{'<About Me />'}</h2>
+          <h2 className="text-4xl sm:text-5xl mb-14 font-mono">{'<About Me />'}</h2>
           <div className="mb-8">
             <h4 className="text-2xl font-bold leading-tight">
               Lazy enough to dislike repetitive tasks.
